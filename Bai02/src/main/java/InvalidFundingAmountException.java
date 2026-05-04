@@ -1,7 +1,9 @@
 import java.util.Locale;
 
+/** Exception thrown when a transaction amount is invalid. */
 public class InvalidFundingAmountException extends BankException {
-    public InvalidFundingAmountException(double amount) {
-        super("Số tiền không hợp lệ: $" + String.format(Locale.US, "%.2f", amount));
-    }
+  /** Creates an exception for the invalid transaction amount. */
+  public InvalidFundingAmountException(double amount) {
+    super("Invalid amount: $" + String.format(Locale.US, "%.2f", amount));
+  }
 }

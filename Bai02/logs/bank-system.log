@@ -1,0 +1,2 @@
+2026-05-04 22:53:47 [Main.main()] INFO  CheckingAccount - Deposited 1000.0 into checking account 1001
+2026-05-04 22:53:47 [Main.main()] INFO  CheckingAccount - Withdrew 500.0 from checking account 1001

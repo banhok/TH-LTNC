@@ -1,16 +1,20 @@
-public class Main {
-    public static void main(String[] args) {
-        Bank bank = new Bank();
-        Customer customer = new Customer(123456789L, "Nguyen Van A");
-        bank.getCustomerList().add(customer);
+/** Demonstrates the bank system. */
+public final class Main {
+  private Main() {}
 
-        CheckingAccount acc = new CheckingAccount(1001, 5000.0);
-        customer.addAccount(acc);
+  /** Runs a small bank system demo. */
+  public static void main(String[] args) {
+    Bank bank = new Bank();
+    Customer customer = new Customer(123456789L, "Nguyen Van A");
+    bank.getCustomerList().add(customer);
 
-        acc.deposit(1000.0);
-        acc.withdraw(500.0);
+    CheckingAccount account = new CheckingAccount(1001, 5000.0);
+    customer.addAccount(account);
 
-        System.out.println(bank.getCustomersInfoByNameOrder());
-        System.out.println(acc.getTransactionHistory());
-    }
+    account.deposit(1000.0);
+    account.withdraw(500.0);
+
+    System.out.println(bank.getCustomersInfoByNameOrder());
+    System.out.println(account.getTransactionHistory());
+  }
 }
